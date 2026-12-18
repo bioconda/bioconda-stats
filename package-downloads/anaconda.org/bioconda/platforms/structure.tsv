@@ -1,3 +1,4 @@
 subdir	total
-linux-64	8471
-osx-64	6393
+linux-64	8516
+osx-64	6423
+osx-arm64	18
