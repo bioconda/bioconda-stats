@@ -1,5 +1,5 @@
 subdir	total
-linux-64	160444
-linux-aarch64	643
+linux-64	160484
+linux-aarch64	645
 osx-64	13963
-osx-arm64	1219
+osx-arm64	1221
